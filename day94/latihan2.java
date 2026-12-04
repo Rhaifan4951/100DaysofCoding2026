@@ -8,12 +8,16 @@ public class latihan2 {
 
         if (umur < 13) {
             System.out.println("Kategori : Anak-anak");
+             
         } else if (umur <= 17) {
             System.out.println("Kategori : Remaja");
+             
         } else if (umur <= 59) {
             System.out.println("Kategori : Dewasa");
+             
         } else {
             System.out.println("Kategori : Lansia");
+             
         }
     }
 
