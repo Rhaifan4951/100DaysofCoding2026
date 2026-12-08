@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Main {
+public class latihan2 {
     public static int fibonacci(int n) {
         if (n == 0) {
             return 0;
