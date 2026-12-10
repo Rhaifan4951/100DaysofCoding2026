@@ -19,7 +19,7 @@ public class latihan3 {
 
         latihan3 objek = new latihan3();
 
-        double rataRata = objek.hitungRataRata(nilai1, nilai2, nilai3);
+        double rataRata = objek.hitungRataRata(n1, n2, n3);
 
         System.out.println("Rata-rata nilai = " + rataRata);
 
